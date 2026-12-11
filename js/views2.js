@@ -148,7 +148,7 @@
         '<label class="field"><span>日期</span><input class="input" type="date" data-act-change="draft-date" value="' + esc(d.date) + '"></label></div>';
       d.entries.forEach((e) => e.sets.forEach((s) => { if (s.done == null) s.done = true; }));
       h += d.entries.length ? WT.entriesHtml('edit', d) : '<div class="empty card"><p>這筆紀錄還沒有動作</p></div>';
-      h += '<div class="add-row"><button class="btn primary block" data-act="ent-add">' + ic('plus', 18) + ' 新增動作</button></div>';
+      h += '<div class="add-row" data-ctx="edit"><button class="btn primary block" data-act="ent-add">' + ic('plus', 18) + ' 新增動作</button><button class="btn ghost" data-act="ent-add" data-visual="1" aria-label="看圖片選擇">' + ic('eye', 20) + '</button></div>';
       h += '<div class="sticky-save"><button class="btn ghost" data-act="draft-cancel">取消</button><button class="btn primary" data-act="draft-save">' + ic('save', 18) + ' 儲存修改</button></div></div>';
       return h;
     },
